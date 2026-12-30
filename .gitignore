@@ -2,3 +2,4 @@
 /horizon-local
 .horizon
 *.hmod
+.horizon/
